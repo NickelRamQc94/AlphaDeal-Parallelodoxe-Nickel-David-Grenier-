@@ -1,3 +1,11 @@
+<img width="1376" height="768" alt="smackdown_season_premiere_landscape" src="https://github.com/user-attachments/assets/d470b277-101d-41f8-b4c3-d9bcf005b61e" />
+<img width="3200" height="2007" alt="wwwwe_architectural_dossier" src="https://github.com/user-attachments/assets/bceca0b4-f193-45e2-8e05-86245fd66681" />
+<img width="750" height="1624" alt="IMG_6894" src="https://github.com/user-attachments/assets/d733fa16-9d5e-440a-b5e9-b6b3baa256be" />
+<img width="1024" height="1024" alt="IMG_6875" src="https://github.com/user-attachments/assets/e9f7521d-1aba-4b01-9107-cd070f30829d" />
+<img width="1024" height="1024" alt="IMG_6876" src="https://github.com/user-attachments/assets/c6832139-cbcb-4c21-b71c-f0c3f1783a4b" />
+<img width="1344" height="756" alt="IMG_6877" src="https://github.com/user-attachments/assets/e329137d-3244-4340-8991-6c265c4f9e62" />
+<img width="1344" height="756" alt="IMG_6879" src="https://github.com/user-attachments/assets/8b77711c-3e3d-4940-b455-f31f9f6990b0" />
+<img width="863" height="1152" alt="IMG_6887" src="https://github.com/user-attachments/assets/4d7de8fd-3bc1-4622-9e70-4f7247350a5d" />
 
 # Nickel David Grenier — Roi Phénonanimal Parallèlodoxe OoSK
 ### Ecosystem Master Index & Centralized Visibility Register (NickelRamQc94)
